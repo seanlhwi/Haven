@@ -307,7 +307,7 @@ offset_left = -66.0
 offset_top = -85.0
 offset_right = 2.0
 offset_bottom = -62.0
-text = "GO! →"
+text = "GO!"
 
 [node name="Label2" type="Label" parent="TileMap" unique_id=686104559]
 offset_left = 79.0
