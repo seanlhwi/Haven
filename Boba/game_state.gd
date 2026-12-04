@@ -28,3 +28,8 @@ func lock_all() -> void:
 
 func has_ability(ability: String) -> bool:
 	return abilities.get(ability, false)
+	
+func new_game() -> void:
+	for ability in abilities:
+		abilities[ability] = false
+		permanent[ability] = false
